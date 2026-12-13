@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StickersHkaya | Stickers, Posters, Photos & Journal Anniversaire</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">✨ Stickers<span>Hkaya</span></div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#boutique">Catalogue</a></li>
+                <li><a href="#custom">Sur-Mesure</a></li>
+                <li><a href="#reseaux">Suivez-nous</a></li>
+            </ul>
+        </nav>
+        <button class="cart-btn" id="open-cart">
+            <i class="fa-solid fa-bag-shopping"></i>
+            <span id="cart-count">0</span>
+        </button>
+    </header>
+
+    <section id="accueil" class="hero">
+        <div class="hero-content">
+            <span class="badge">🎀 Stickers • Posters A4/A5/A6 • Photos • Journal Anniversaire</span>
+            <h1>Kol sticker 3andou <span class="highlight">7kaya</span> w vibe khassa !</h1>
+            <p>Stickers Tounsi, Bac & 9raya, Cats, Moon, Coréen, Tom & Jerry, posters A4/A5/A6, tirage photos w journal anniversaire personnalisé.</p>
+            <div class="hero-buttons">
+                <a href="#boutiquss="btn-secondary">Commande Sur-Mesure 🎨</a>
+            </div>
+        </div>
+
+        <div class="hero-stickers">
+            <div class="sticker-badge s1">🐱 Stickers Cute</div>
+            <div class="sticker-badge s2">🖼️ Posters A4/A5/A6</div>
+            <div class="sticker-badge s3">📸 Photos Carré/A5/A4</div>
+            <div class="sticker-badge s4">🎂 Journal 5.000 DT</div>
+            <div class="sticker-badge s5">🇹🇳 Tounsi & Bac</div>
+            <div class="sticker-badge s6">🌙 Moon & Coréen</div>
+        </div>
+    </section>e" class="btn-primary">Chouf el Catalogue ✨</a>
+                <a href="#custom" cla
+
+    <section id="boutique" class="shop-section">
+        <div class="section-title">
+            <h2>Nos Créations <span>StickersHkaya</span></h2>
+            <p>Khtar el catégorie w el format eli ya3jbek w zid lel panier mte3ek</p>
+        </div>
+
+        <div class="categories">
+            <button class="cat-btn active" data-cat="all">✨ Tout</button>
+            <button class="cat-btn" data-cat="stickers">🎀 Stickers</button>
+            <button class="cat-btn" data-cat="posters">🖼️ Posters</button>
+            <button class="cat-btn" data-cat="photos">📸 Photos</button>
+            <button class="cat-btn" data-cat="journal">🎂 Journal Anniversaire</button>
+        </div>
+
+        <div class="stickers-grid" id="stickers-grid"></div>
+    </section>
+
+    <section id="custom" class="custom-section">
+        <div class="custom-card">
+            <div class="custom-text">
+                <span class="badge-white">💡 Sur-Mesure</span>
+                <h2>T7eb journal anniversaire walla poster b-tsawrek ?</h2>
+                <p>Ab3athli tsawrek, dates, messages walla idée sticker/poster, w na3melhelek b-design mzyen 3la 9yas el cadeau walla el vibe mte3ek !</p>
+                <a href="#reseaux" class="btn-white">Ab3athli en DM 📲</a>
+            </div>
+            <div class="custom-art">
+                <div class="die-cut-preview">
+                    <span>🎂</span>
+                    <p>Journal 5 DT</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="reseaux" class="footer">
+        <h2>Rejoins la famille <span>StickersHkaya</span> 🌸</h2>
+        <p>Taba3na 3la Instagram, TikTok w Facebook bech tchouf les nouveautés w t3addi commande :</p>
+        
+        <div class="social-links">
+            <a href="https://www.instagram.com/__stickers__hkaya_?evlk=MXJldmkzaTQyMHVmOA==" target="_blank" rel="noopener noreferrer" class="social-pill insta">
+                <i class="fa-brands fa-instagram"></i>
+                <span>@__stickers__hkaya_</span>
+            </a>
+            <a href="https://www.tiktok.com/@__stickers__hkaya_?_r=1&_t=ZS-9CC0bZa11CH" target="_blank" rel="noopener noreferrer" class="social-pill tiktok">
+                <i class="fa-brands fa-tiktok"></i>
+                <span>@__stickers__hkaya_</span>
+            </a>
+            <a href="https://www.facebook.com/share/1KzT4mY4oF/" target="_blank" rel="noopener noreferrer" class="social-pill fcb">
+                <i class="fa-brands fa-facebook-f"></i>
+                <span>StickersHkaya</span>
+            </a>
+        </div>
+
+        <p class="copy">© 2026 StickersHkaya • Stickers, Posters, Photos & Journal Anniversaire 🇹🇳</p>
+    </footer>
+
+    <div class="cart-modal" id="cart-modal">
+        <div class="cart-box">
+            <div class="cart-header">
+                <h3>🛍️ Ma Sélection StickersHkaya</h3>
+                <button id="close-cart"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="cart-items" id="cart-items">
+                <p class="empty-msg">El panier mte3ek feragh tawa... Khtar des produits cute ! ✨</p>
+            </div>
+            <div class="cart-footer">
+                <div class="total-row">
+                    <span>Total estimé :</span>
+                    <strong id="cart-total">0.000 DT</strong>
+                </div>
+                <button class="btn-order" id="copy-order">Copier ma commande (bech tab3athha DM) 📋</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
